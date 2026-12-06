@@ -1,0 +1,23 @@
+name: pizza_pete_app
+description: "PizzaPete mobile and web ordering client."
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ^3.10.0
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.11.1
+  flutter_secure_storage: ^11.2.0
+  image_picker: ^1.2.4
+  video_player: ^2.14.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/pizza_hero_poster.png
+    - assets/videos/fire-background.mp4

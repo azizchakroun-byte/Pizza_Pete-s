@@ -1,0 +1,142 @@
+:root {
+  color-scheme: light;
+  --pp-page: #fff8ed;
+  --pp-surface: #fffdf8;
+  --pp-card: #ffffff;
+  --pp-text: #302017;
+  --pp-muted: #806e5d;
+  --pp-line: #eadfcc;
+  --pp-tomato: #e65a42;
+  --pp-accent: #efa64c;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --pp-page: #171310;
+  --pp-surface: #211b16;
+  --pp-card: #29211b;
+  --pp-text: #f6eee4;
+  --pp-muted: #c4b3a2;
+  --pp-line: #493b30;
+  --pp-tomato: #f16c50;
+  --pp-accent: #e8a351;
+}
+
+html[data-theme="dark"] body {
+  background-color: var(--pp-page) !important;
+  color: var(--pp-text) !important;
+}
+
+html[data-theme="dark"] :is(.navbar, .menu-navigation, .products-section, .offer-banner, .standalone-main, .delivery-card, .profile-page, .auth-card, .atelier-page, .atelier-receipt, .atelier-stage, .atelier-pantry) {
+  background-color: var(--pp-page) !important;
+  color: var(--pp-text) !important;
+  border-color: var(--pp-line) !important;
+}
+
+html[data-theme="dark"] :is(.product-card, .basket-line, .empty-basket, .delivery-card form, .profile-form, .profile-card, .atelier-ingredient, .atelier-category-tabs, .atelier-delivery) {
+  background-color: var(--pp-card) !important;
+  color: var(--pp-text) !important;
+  border-color: var(--pp-line) !important;
+}
+
+html[data-theme="dark"] :is(h1, h2, h3, h4, p, label, .logo, .nav-links a, .back-link, .menu-section-heading, .section-number, .product-content h3, .basket-description, .atelier-brand, .atelier-order-ref, .atelier-pantry-heading, .atelier-stepper, .form-heading, .small-title, .quote) {
+  color: var(--pp-text) !important;
+}
+
+html[data-theme="dark"] :is(.menu-page, .home-page, .profile-page) :is(.menu-eyebrow, .menu-small-title, .product-content p, .menu-section-heading p, .profile-hint, .profile-help, .standalone-main p, .auth-card p) {
+  color: var(--pp-muted) !important;
+}
+
+html[data-theme="dark"] :is(input, textarea, select, .input-group input) {
+  background-color: #211b16 !important;
+  color: var(--pp-text) !important;
+  border-color: var(--pp-line) !important;
+}
+
+html[data-theme="dark"] :is(.filter-btn, .menu-filters button, .customize-button, .atelier-top-nav button, .atelier-category-tabs button) {
+  background-color: #29211b !important;
+  color: var(--pp-text) !important;
+  border-color: var(--pp-line) !important;
+}
+
+html[data-theme="dark"] :is(.filter-btn.active, .menu-filters button.active, .atelier-category-tabs button.is-current) {
+  background-color: var(--pp-tomato) !important;
+  color: #fff !important;
+}
+
+html[data-theme="dark"] :is(.menu-page footer, footer) {
+  background-color: #110e0c !important;
+  color: var(--pp-text) !important;
+}
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--pp-line);
+  border-radius: 50%;
+  color: var(--pp-text);
+  background: var(--pp-surface);
+  font: 700 19px/1 Arial, sans-serif;
+  cursor: pointer;
+  transition: transform .18s ease, background-color .18s ease;
+}
+
+.theme-toggle:hover { transform: translateY(-1px); background: var(--pp-card); }
+.nav-actions .theme-toggle { margin-inline: 4px; }
+.navbar > .theme-toggle { margin-left: auto; margin-right: 16px; }
+
+html[data-theme="dark"] .video-background {
+  background-color: #171310;
+}
+
+html[data-theme="dark"] .overlay {
+  background: linear-gradient(90deg, rgba(13, 10, 8, .77), rgba(13, 10, 8, .58));
+}
+
+html:not([data-theme="dark"]) body:has(.video-background) {
+  background: var(--pp-page);
+  color: var(--pp-text);
+}
+
+html:not([data-theme="dark"]) .video-background {
+  background-color: var(--pp-page);
+}
+
+html:not([data-theme="dark"]) .overlay {
+  background: linear-gradient(90deg, rgba(255, 248, 237, .88), rgba(255, 248, 237, .72));
+}
+
+html:not([data-theme="dark"]) :is(.auth-card, .card-logo) {
+  color: var(--pp-text);
+}
+
+html:not([data-theme="dark"]) .auth-card {
+  background: rgba(255, 253, 248, .94);
+  border-color: rgba(48, 32, 23, .14);
+  box-shadow: 0 25px 80px rgba(48, 32, 23, .18);
+}
+
+html:not([data-theme="dark"]) :is(.form-heading h2, .welcome-section h1, .back-home) { color: var(--pp-text); }
+html:not([data-theme="dark"]) :is(.form-heading p, .welcome-text, .quote) { color: var(--pp-muted); }
+html:not([data-theme="dark"]) .input-group label { color: var(--pp-text); }
+html:not([data-theme="dark"]) .input-group input { background: #fff; color: var(--pp-text); border-color: var(--pp-line); }
+
+html:not([data-theme="dark"]) body.home-page {
+  background: var(--pp-page);
+  color: var(--pp-text);
+}
+
+html:not([data-theme="dark"]) body.home-page .navbar { background: var(--pp-page); }
+html:not([data-theme="dark"]) body.home-page .home-hero { background-color: var(--pp-page); }
+html:not([data-theme="dark"]) body.home-page .hero-overlay { background: linear-gradient(90deg, rgba(255,248,237,.91), rgba(255,248,237,.56)); }
+html:not([data-theme="dark"]) body.home-page :is(.hero-copy, .hero-copy h1, .hero-description, .hero-subtitle, .hero-text-link, .tag-line, .home-page .navbar a) { color: var(--pp-text); }
+html:not([data-theme="dark"]) body.home-page :is(.category-card, .home-promo) { background-color: var(--pp-card); color: var(--pp-text); border-color: var(--pp-line); }
+html:not([data-theme="dark"]) body.home-page :is(.featured-section, .home-promo) { color: var(--pp-text); }
+
+@media (max-width: 500px) {
+  .navbar > .theme-toggle { margin-right: 8px; }
+  .theme-toggle { width: 36px; height: 36px; flex-basis: 36px; }
+}
